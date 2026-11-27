@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Vishnu 👋
 
-<!--
-**Vishnu-Ramjiyani/Vishnu-Ramjiyani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Full Stack Developer | Backend Focused
 
-Here are some ideas to get you started:
+I'm a Software Developer with **1.5 years of professional experience**, currently working at a startup.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My primary focus is backend development using **Java and Spring Boot**, along with experience building frontend applications using React.
+
+### 🛠️ Tech Stack
+
+**Backend**
+- Java
+- Spring Boot
+- REST APIs
+- Hibernate
+- Spring Data JPA
+
+**Frontend**
+- React
+- JavaScript
+- Material UI
+
+**Databases**
+- MySQL
+- PostgreSQL
+
+**Tools**
+- Git
+- GitHub
+
+### 💻 What I Do
+- Develop REST APIs using Spring Boot.
+- Build backend business logic and services.
+- Work with relational databases.
+- Integrate frontend applications with backend APIs.
+- Develop and maintain full-stack applications.
+
+### 📫 Connect With Me
+- GitHub: [Vishnu-Ramjiyani](https://github.com/Vishnu-Ramjiyani)
+- LinkedIn: Add your LinkedIn URL
+- Email: Add your professional email
+
