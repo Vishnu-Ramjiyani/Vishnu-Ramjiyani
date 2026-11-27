@@ -37,6 +37,6 @@ My primary focus is backend development using **Java and Spring Boot**, along wi
 
 ### 📫 Connect With Me
 - GitHub: [Vishnu-Ramjiyani](https://github.com/Vishnu-Ramjiyani)
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your professional email
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/vishnu-ramjiyani/)
+- Email: work.vishnuramjiyani@gamil.com
 
